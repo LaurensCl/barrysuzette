@@ -1,0 +1,9 @@
+# Statische site: geen build nodig, Netlify serveert de map zoals hij is.
+[build]
+  publish = "."
+  command = ""
+
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=604800"
