@@ -14,8 +14,10 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<script>/* Kerstsfeer tot 1 januari 2027 00:00 Amsterdamse tijd, daarna vanzelf de gewone site */(function(){var e=Date.parse("2027-01-01T00:00:00+01:00"),r=e-Date.now();if(r>0){document.documentElement.classList.add("kerst");if(r<2147483647)setTimeout(function(){document.documentElement.classList.remove("kerst")},r)}})();</script>
+<script>/* Kerstsfeer tot 1 januari 2027 00:00 Amsterdamse tijd, daarna vanzelf de gewone site */(function(){var e=Date.parse("2027-01-01T00:00:00+01:00"),r=e-Date.now();if(r>0){document.documentElement.classList.add("kerst");if(r<2147483647)setTimeout(function(){document.documentElement.classList.remove("kerst");var l=document.querySelector("link[rel=icon]");if(l)l.href="/assets/favicon.svg"},r)}})();</script>
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+<script>if(document.documentElement.classList.contains("kerst"))document.querySelector("link[rel=icon]").href="/assets/favicon-kerst.svg";</script>
+
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Archivo:wght@400;500;600;700&family=Permanent+Marker&display=swap">
