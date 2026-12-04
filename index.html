@@ -14,6 +14,7 @@
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
+<script>/* Kerstsfeer tot 1 januari 2027 00:00 Amsterdamse tijd, daarna vanzelf de gewone site */(function(){var e=Date.parse("2027-01-01T00:00:00+01:00"),r=e-Date.now();if(r>0){document.documentElement.classList.add("kerst");if(r<2147483647)setTimeout(function(){document.documentElement.classList.remove("kerst")},r)}})();</script>
 <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -26,7 +27,7 @@
   <div class="wrap">
     <a class="logo" href="/">Barry &amp; Suzette<small>Alle 20 goed</small></a>
     <nav class="top" aria-label="Hoofdmenu">
-      <a href="#kerst">Kerst</a>
+      <a class="only-xmas" href="#kerst">Kerst</a>
       <a href="#tournee">Tournee</a>
       <a href="#bewijs">Bewijs</a>
       <a href="#singles">Singles</a>
@@ -41,19 +42,19 @@
   <div class="hero">
     <div class="wrap">
       <div>
-        <p class="sticker">Nieuw: de kerstsingle!</p>
+        <p class="sticker only-xmas">Nieuw: de kerstsingle!</p><p class="sticker no-xmas">Na de uitverkochte Genau. Prost! Tour 2026</p>
         <h1>Barry &amp;<span>Suzette</span></h1>
-        <p class="shout">Wir wünschen euch eine heisses Kerst!</p>
+        <p class="shout only-xmas">Wir wünschen euch eine heisses Kerst!</p><p class="shout no-xmas">Achtung, achtung! Hosen runter, Schnaps rein!</p>
         <p class="intro">Duitse après-ski met een knipoog. In 2027 terug met de Hosen runter, Schnaps rein! Tournee en twintig gloednieuwe knallers.</p>
         <div class="btns">
-          <a class="btn white" href="#kerst">De kerstsingle</a>
+          <a class="btn white only-xmas" href="#kerst">De kerstsingle</a>
           <a class="btn white" href="#tournee">Tournee 2027</a>
           <a class="btn white" href="https://open.spotify.com/artist/4ahfbkRnBppBKiyBUtzGzU" target="_blank" rel="noopener">Op Spotify</a>
         </div>
       </div>
       <div class="photo">
         <span class="stamp">Uitverkocht</span>
-        <svg class="hat" viewBox="0 0 120 100" aria-hidden="true"><path d="M14 78 C30 30 70 6 104 18 C92 36 86 56 84 78 Z" fill="#E3122C"/><path d="M104 18 C112 24 114 34 108 40" stroke="#E3122C" stroke-width="10" fill="none"/><circle cx="108" cy="44" r="11" fill="#fff"/><rect x="4" y="72" width="92" height="22" rx="11" fill="#fff"/></svg>
+        <svg class="hat only-xmas" viewBox="0 0 120 100" aria-hidden="true"><path d="M14 78 C30 30 70 6 104 18 C92 36 86 56 84 78 Z" fill="#E3122C"/><path d="M104 18 C112 24 114 34 108 40" stroke="#E3122C" stroke-width="10" fill="none"/><circle cx="108" cy="44" r="11" fill="#fff"/><rect x="4" y="72" width="92" height="22" rx="11" fill="#fff"/></svg>
         <figure class="pola wide">
           <img src="/assets/img/barrie-en-suzette.jpg" width="1212" height="674" alt="Suzette en Barry proosten met een glas schnaps voor een skihut in de sneeuw">
           <figcaption>Sölden, show 1 van 48</figcaption>
@@ -62,9 +63,10 @@
     </div>
   </div>
 
-  <div class="ticker" aria-hidden="true"><div>Frohe Kerst · Glühwein voor iedereen · 46 keer uitverkocht · Tournee 2027 · Eine heisses Kerst · Frohe Kerst · Glühwein voor iedereen · 46 keer uitverkocht · Tournee 2027 · Eine heisses Kerst ·&nbsp;</div></div>
+  <div class="ticker no-xmas" aria-hidden="true"><div>Genau. Prost! Tour 2026 · 46 keer uitverkocht · Hosen runter, Schnaps rein! Tournee 2027 · Alle 20 goed · Genau. Prost! Tour 2026 · 46 keer uitverkocht · Hosen runter, Schnaps rein! Tournee 2027 · Alle 20 goed ·&nbsp;</div></div>
+  <div class="ticker only-xmas" aria-hidden="true"><div>Frohe Kerst · Glühwein voor iedereen · 46 keer uitverkocht · Tournee 2027 · Eine heisses Kerst · Frohe Kerst · Glühwein voor iedereen · 46 keer uitverkocht · Tournee 2027 · Eine heisses Kerst ·&nbsp;</div></div>
 
-  <section id="kerst" class="xmas">
+  <section id="kerst" class="xmas only-xmas">
     <div class="wrap">
       <div>
         <p class="eyebrow">Nieuw · de kerstsingle</p>
@@ -212,7 +214,7 @@
 </main>
 
 <footer>
-  <div class="wrap"><span>© 2026 Barry &amp; Suzette · Alle 20 goed</span><span class="prost">Frohe Kerst. Genau. Prost!</span></div>
+  <div class="wrap"><span>© 2026 Barry &amp; Suzette · Alle 20 goed</span><span class="prost"><span class="only-xmas">Frohe Kerst. </span>Genau. Prost!</span></div>
 </footer>
 
 </body>
